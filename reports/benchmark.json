@@ -1,0 +1,192 @@
+{
+  "project": "minwon-annae-mun",
+  "generatedAt": "2026-12-29",
+  "note": "가상 통화 100건 · 내부 시나리오 실측, 실사용자 수 아님",
+  "corpus": {
+    "calls": 100,
+    "units": 12,
+    "repeatedQuestions": 7,
+    "holdout": 12,
+    "repeats": 50
+  },
+  "before": {
+    "method": "낱말 그대로만 찾기(전입신고·인감증명·등본·초본·복지·쓰레기·주차·민방위)",
+    "correct": 40,
+    "unclassified": 60,
+    "wrong": 0,
+    "accuracy": 0.4,
+    "manualMinutesAssumed": 180.0,
+    "manualHoursAssumed": 3.0,
+    "assumptions": {
+      "readSecPerCall": 45,
+      "draftMinPerQuestion": 15
+    }
+  },
+  "after": {
+    "correct": 100,
+    "unclassified": 0,
+    "wrong": 0,
+    "accuracy": 1.0,
+    "top7Count": 75,
+    "top7Share": 0.75,
+    "top7DurationShare": 0.7532,
+    "posterEntries": 7,
+    "scripts": 7,
+    "afterMinutesTarget": 10,
+    "speedupX": 18.0,
+    "posterPages": 1,
+    "posterHeightPx": 1122.5,
+    "posterWidthPx": 793.7,
+    "a4HeightPx": 1122.5,
+    "posterFitsOnePage": true
+  },
+  "holdout": {
+    "total": 12,
+    "correct": 9,
+    "unclassified": 3,
+    "wrong": 0,
+    "accuracy": 0.75
+  },
+  "timing": {
+    "repeats": 50,
+    "analyzeMedianMs": 0.058,
+    "analyzeMeanMs": 0.183,
+    "analyzeP95Ms": 0.244
+  },
+  "analysis": {
+    "total": 100,
+    "totalDurationSec": 11750,
+    "unknown": 0,
+    "top7Count": 75,
+    "top7Share": 0.75,
+    "top7DurationShare": 0.7532,
+    "repeated7": [
+      {
+        "id": "jeonin",
+        "label": "전입신고",
+        "count": 15,
+        "share": 0.15,
+        "durationSec": 1860,
+        "rank": 1
+      },
+      {
+        "id": "ingam",
+        "label": "인감·본인서명",
+        "count": 13,
+        "share": 0.13,
+        "durationSec": 1340,
+        "rank": 2
+      },
+      {
+        "id": "deungbon",
+        "label": "등본·초본",
+        "count": 12,
+        "share": 0.12,
+        "durationSec": 1560,
+        "rank": 3
+      },
+      {
+        "id": "bokji",
+        "label": "복지·긴급복지",
+        "count": 11,
+        "share": 0.11,
+        "durationSec": 1336,
+        "rank": 4
+      },
+      {
+        "id": "sseuregi",
+        "label": "쓰레기·재활용",
+        "count": 9,
+        "share": 0.09,
+        "durationSec": 894,
+        "rank": 5
+      },
+      {
+        "id": "jucha",
+        "label": "주차·불법주정차",
+        "count": 8,
+        "share": 0.08,
+        "durationSec": 1050,
+        "rank": 6
+      },
+      {
+        "id": "minbangwi",
+        "label": "민방위",
+        "count": 7,
+        "share": 0.07,
+        "durationSec": 810,
+        "rank": 7
+      }
+    ],
+    "others": [
+      {
+        "id": "gajok",
+        "label": "가족관계등록",
+        "count": 6,
+        "share": 0.06
+      },
+      {
+        "id": "gita",
+        "label": "시설·행사",
+        "count": 6,
+        "share": 0.06
+      },
+      {
+        "id": "hwangjeong",
+        "label": "확정일자·전월세",
+        "count": 5,
+        "share": 0.05
+      },
+      {
+        "id": "jeungmyeong",
+        "label": "주민등록증",
+        "count": 4,
+        "share": 0.04
+      },
+      {
+        "id": "jibangse",
+        "label": "지방세",
+        "count": 4,
+        "share": 0.04
+      }
+    ]
+  },
+  "tagMismatch": 0,
+  "posterMeasure": {
+    "generatedAt": "2026-12-29",
+    "screen": {
+      "widthPx": 794,
+      "heightPx": 1122.9,
+      "scrollHeight": 1121,
+      "clientHeight": 1121,
+      "items": 7
+    },
+    "print": {
+      "widthPx": 793.7,
+      "heightPx": 1122.5,
+      "scrollHeight": 1123,
+      "clientHeight": 1123
+    },
+    "a4WidthPx": 793.7,
+    "a4HeightPx": 1122.5,
+    "widthPx": 793.7,
+    "heightPx": 1122.5,
+    "contentOverflowPx": 0,
+    "pages": 1,
+    "pdfBytes": 171557,
+    "fitsOnePage": true
+  },
+  "gate": {
+    "pass": true,
+    "checks": {
+      "jsPyMismatchZero": true,
+      "afterAccuracy100": true,
+      "baselineLower": true,
+      "top7Is75": true,
+      "posterHas7": true,
+      "posterSinglePage": true,
+      "holdoutNoWrong": true,
+      "computeFast": true
+    }
+  }
+}

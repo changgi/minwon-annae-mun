@@ -1,0 +1,53 @@
+{
+  "note": "규칙에 없던 새 말투 12건 — 일반화 확인용 가상 질문",
+  "items": [
+    {
+      "category": "jeonin",
+      "question": "살던 곳을 떠나 새 집에 자리 잡았는데 관청에 알려야 하나요?"
+    },
+    {
+      "category": "ingam",
+      "question": "위임장 들고 왔는데 가족 도장 대신 찍어도 되나요?"
+    },
+    {
+      "category": "deungbon",
+      "question": "주민등록표 사본 한 장 필요합니다"
+    },
+    {
+      "category": "bokji",
+      "question": "형편이 갑자기 어려워졌는데 나라에서 받을 수 있는 게 있을까요?"
+    },
+    {
+      "category": "sseuregi",
+      "question": "가구 버리는 날이 정해져 있나요?"
+    },
+    {
+      "category": "jucha",
+      "question": "차를 도로에 세워 두었다가 끌려갔어요"
+    },
+    {
+      "category": "minbangwi",
+      "question": "교육 이수 확인서 필요해서 왔어요"
+    },
+    {
+      "category": "gajok",
+      "question": "아이 출생 사실을 등록하러 왔어요"
+    },
+    {
+      "category": "hwangjeong",
+      "question": "집주인한테 보증금 보호받으려면 서류가 뭐가 필요하죠?"
+    },
+    {
+      "category": "jeungmyeong",
+      "question": "신분증을 새로 만들어야 해요"
+    },
+    {
+      "category": "jibangse",
+      "question": "세금 고지서 금액이 틀린 것 같아요"
+    },
+    {
+      "category": "gita",
+      "question": "동네 배드민턴 강좌 신청하려고요"
+    }
+  ]
+}

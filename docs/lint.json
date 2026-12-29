@@ -1,0 +1,89 @@
+{
+  "schema": "agentic-repo-standard-report.v1",
+  "project": "/workspace/repos/minwon-annae-mun",
+  "generated_at": "2026-12-29T16:30:05",
+  "verdict": "PASS",
+  "score": 100.0,
+  "score_max": 100.0,
+  "failed": [],
+  "gates": [
+    {
+      "id": "RS-1",
+      "name": "PRODUCT.md — 문제·사용자·비목표·성공 지표",
+      "weight": 12,
+      "pass": true,
+      "detail": "절 4/4 · 22줄"
+    },
+    {
+      "id": "RS-2",
+      "name": "DESIGN.md — 색·글꼴·간격·컴포넌트·접근성",
+      "weight": 10,
+      "pass": true,
+      "detail": "절 5/5 · 32줄"
+    },
+    {
+      "id": "RS-3",
+      "name": "SECURITY.md — 자산·행위자·신뢰 경계·위협·비밀·신고",
+      "weight": 12,
+      "pass": true,
+      "detail": "절 6/6 · 33줄"
+    },
+    {
+      "id": "RS-4",
+      "name": "verify 스킬 — name·실제 실행·스킵 규칙",
+      "weight": 10,
+      "pass": true,
+      "detail": "name=verify · 레시피 참조 · 스킵 규칙 · 실제 실행"
+    },
+    {
+      "id": "RS-5",
+      "name": "verify 레시피 — 스키마(빌드·실행·확인·시간·skip_policy)",
+      "weight": 12,
+      "pass": true,
+      "detail": "checks 6 · build 1 · port 8800 · skip_policy fail"
+    },
+    {
+      "id": "RS-6",
+      "name": "수치 목표 — 숫자 시간 예산, 모호한 말 금지",
+      "weight": 8,
+      "pass": true,
+      "detail": "ready_ms=1500 · ci_p90_minutes=10"
+    },
+    {
+      "id": "RS-7",
+      "name": "자리표시자 0 — TODO·{{…}}·TBD 남김 없음",
+      "weight": 10,
+      "pass": true,
+      "detail": "자리표시자 0"
+    },
+    {
+      "id": "RS-8",
+      "name": "주간 유지보수 — 체크박스 8개 이상, 6범주",
+      "weight": 10,
+      "pass": true,
+      "detail": "체크박스 12개 · 범주 6/6"
+    },
+    {
+      "id": "RS-9",
+      "name": "에이전트 연결 — AGENTS/CLAUDE 가 네 문서를 가리킴",
+      "weight": 8,
+      "pass": true,
+      "detail": "AGENTS.md 가 네 문서를 가리킴"
+    },
+    {
+      "id": "RS-10",
+      "name": "비밀·개인정보 0 — 키·주민번호·휴대전화 없음",
+      "weight": 8,
+      "pass": true,
+      "detail": "비밀·개인정보 0"
+    }
+  ],
+  "files": {
+    "product": "docs/PRODUCT.md",
+    "design": "DESIGN.md",
+    "security": "docs/SECURITY.md",
+    "verify_skill": ".claude/skills/verify/SKILL.md",
+    "recipe": ".claude/skills/verify/verify.recipe.json",
+    "weekly": "docs/WEEKLY_MAINTENANCE.md"
+  }
+}

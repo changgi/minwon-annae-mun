@@ -1,0 +1,52 @@
+{
+  "schema": "verify-recipe.v1",
+  "project": "minwon-annae-mun",
+  "stack": "static",
+  "build": [
+    "node --check engine/minwon-engine.js && node --check app/app.js && node --check scripts/run_engine.mjs"
+  ],
+  "launch": {
+    "command": "python3 -m http.server 8800 --bind 127.0.0.1",
+    "port": 8800,
+    "health_url": "http://127.0.0.1:8800/index.html",
+    "ready_timeout_s": 15
+  },
+  "checks": [
+    {
+      "name": "index-200",
+      "command": "curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:8800/",
+      "expect": { "exit_code": 0, "contains": "200" }
+    },
+    {
+      "name": "engine-200",
+      "command": "curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:8800/engine/minwon-engine.js",
+      "expect": { "exit_code": 0, "contains": "200" }
+    },
+    {
+      "name": "calls-200",
+      "command": "python3 -c \"import urllib.request; print(urllib.request.urlopen('http://127.0.0.1:8800/data/calls.json').read(16).decode())\"",
+      "expect": { "exit_code": 0, "contains": "{\n  \"note\"" }
+    },
+    {
+      "name": "unit-tests",
+      "command": "node --test tests/*.test.mjs",
+      "expect": { "exit_code": 0, "contains": "pass 11" }
+    },
+    {
+      "name": "benchmark-gate",
+      "command": "python3 scripts/benchmark.py --gate",
+      "expect": { "exit_code": 0, "contains": "PASS" }
+    },
+    {
+      "name": "doc-sync",
+      "command": "python3 scripts/verify_doc_sync.py --gate",
+      "expect": { "exit_code": 0, "contains": "어긋남 0" }
+    }
+  ],
+  "budgets": {
+    "ready_ms": 1500,
+    "ci_p90_minutes": 10
+  },
+  "timeout_s": 600,
+  "skip_policy": "fail"
+}

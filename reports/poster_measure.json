@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-12-29",
+  "screen": {
+    "widthPx": 794,
+    "heightPx": 1122.9,
+    "scrollHeight": 1121,
+    "clientHeight": 1121,
+    "items": 7
+  },
+  "print": {
+    "widthPx": 793.7,
+    "heightPx": 1122.5,
+    "scrollHeight": 1123,
+    "clientHeight": 1123
+  },
+  "a4WidthPx": 793.7,
+  "a4HeightPx": 1122.5,
+  "widthPx": 793.7,
+  "heightPx": 1122.5,
+  "contentOverflowPx": 0,
+  "pages": 1,
+  "pdfBytes": 171557,
+  "fitsOnePage": true
+}

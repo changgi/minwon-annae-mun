@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "root": ".",
+  "files": 4,
+  "findings": [],
+  "counts": {
+    "fail": 0,
+    "warn": 0,
+    "info": 0
+  },
+  "by_id": {},
+  "passes": {
+    "1": "Spacing",
+    "2": "Color",
+    "3": "Icons",
+    "4": "Copy",
+    "5": "Type",
+    "6": "Layout",
+    "7": "Details",
+    "8": "Visuals",
+    "9": "Motion"
+  }
+}

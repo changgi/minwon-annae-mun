@@ -1,0 +1,13 @@
+{
+  "name": "minwon-annae-mun",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "주민센터 전화 100통의 절반, 같은 질문이었다 — 민원 안내문 (가상 통화 100건 → A4 안내문 1장)",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "bench": "python3 scripts/benchmark.py",
+    "bench:gate": "python3 scripts/benchmark.py --gate"
+  },
+  "engines": { "node": ">=20" }
+}

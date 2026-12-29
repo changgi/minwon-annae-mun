@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>민원 안내문 — 주민센터 전화 100통의 절반, 같은 질문이었다</title>
+<meta name="description" content="가상 통화 100건에서 반복 질문 7종을 뽑아 큰 글씨 A4 민원 안내문 1장과 전화 응대 스크립트·QR 자리까지 만드는 민원 안내문 도우미." />
+<meta name="theme-color" content="#14335a" />
+<link rel="canonical" href="https://changgi.github.io/minwon-annae-mun/" />
+<meta property="og:title" content="주민센터 전화 100통의 절반, 같은 질문이었다 — 민원 안내문" />
+<meta property="og:description" content="가상 통화 100건 → 반복 질문 7종(75.0%) → 큰 글씨 A4 안내문 1장 · 전화 스크립트 7종. 분류 정확도 40% → 100%, 3시간 → 10분." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://changgi.github.io/minwon-annae-mun/" />
+<meta property="og:image" content="https://changgi.github.io/minwon-annae-mun/docs/screenshots/og-cover.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="민원 안내문" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="주민센터 전화 100통의 절반, 같은 질문이었다 — 민원 안내문" />
+<meta name="twitter:description" content="가상 통화 100건 → 반복 질문 7종 → 큰 글씨 A4 안내문 1장 · 전화 스크립트 7종." />
+<meta name="twitter:image" content="https://changgi.github.io/minwon-annae-mun/docs/screenshots/og-cover.png" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314335a'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23fff8ec'%3E%EB%AF%BC%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="./app/styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="민원 안내문 처음으로">
+      <span class="brand-mark" aria-hidden="true">민</span>
+      <span class="brand-name">민원 안내문</span>
+      <span class="brand-sub">Minwon Notice</span>
+    </a>
+    <nav class="nav" aria-label="화면 이동">
+      <a href="#demo">안내문 만들기</a>
+      <a href="#script">전화 스크립트</a>
+      <a href="#calls">통화 100건</a>
+      <a href="#bench">실측</a>
+      <a href="#how">만든 과정</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="h-title">
+    <div class="hero-copy">
+      <p class="eyebrow">2026 AI 불씨 타산지석 10호 · 주민센터 창구 담당 공무원을 위한</p>
+      <h1 id="h-title">주민센터 전화 100통의 절반, <span class="nowrap">같은 질문이었다</span></h1>
+      <p class="lede">가상 통화 <strong>100건</strong>에서 반복 질문 <strong>7종</strong>을 뽑아, 큰 글씨 <strong>A4 민원 안내문 1장</strong>과 <b>전화 응대 스크립트</b>, <b>QR 링크 자리</b>를 만듭니다. 전화 100통이 안내문 한 장이 됩니다.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#demo">안내문 미리 보기</a>
+        <a class="btn ghost" href="#bench">실측표 보기</a>
+      </div>
+    </div>
+    <div class="board-card" aria-label="게시판 요약">
+      <div class="board-head">
+        <span class="board-pin" aria-hidden="true"></span>
+        <span class="board-label">오늘의 게시판</span>
+        <span class="board-count">전화 <span id="stat-calls">100</span>통</span>
+      </div>
+      <div class="board-title">자주 묻는 질문 TOP 7</div>
+      <dl class="board-stats">
+        <div><dt>반복 7종 비중</dt><dd id="stat-share">75.0%</dd></div>
+        <div><dt>안내문</dt><dd id="stat-poster">1장</dd></div>
+        <div><dt>분류 정확도</dt><dd id="stat-acc">100%</dd></div>
+        <div><dt>수작업 → 앱</dt><dd id="stat-time">3시간 → 10분</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="persona" aria-labelledby="h-persona">
+    <h2 id="h-persona" class="sr-only">한 사람의 하루</h2>
+    <div class="persona-card">
+      <span class="persona-tag">오늘의 창구 담당</span>
+      <p><strong>박지훈 주무관(34)</strong> · 서울 ○○동 주민센터 민원창구 4년 차</p>
+      <p>하루 <b>100통</b> 전화를 받으며 “전입신고요?”, “등본 한 통이요” 같은 <b>같은 질문</b>에 같은 답을 반복합니다.</p>
+      <p>안내문을 만들려면 통화 기록을 하나씩 읽고 질문을 손으로 추려야 해서, 점심시간까지 <b>3시간</b>이 넘게 걸립니다.</p>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="전과 후 숫자">
+    <div class="strip-grid">
+      <div class="strip-cell"><span class="strip-k">들어온 전화</span><span class="strip-v"><s>100통</s> → 안내문 1장</span></div>
+      <div class="strip-cell"><span class="strip-k">반복 질문 7종</span><span class="strip-v">75통 · 75.0%</span></div>
+      <div class="strip-cell"><span class="strip-k">질문 분류 정확도</span><span class="strip-v"><s>40.0%</s> → 100.0%</span></div>
+      <div class="strip-cell"><span class="strip-k">작성 시간</span><span class="strip-v"><s>3시간</s> → 10분</span></div>
+    </div>
+    <p class="strip-note">가상 통화 100건으로 잰 내부 실측입니다. 실사용자 수가 아닙니다. 3시간은 통화 1건 45초·질문 1종 15분, 10분은 검토 8분·인쇄 2분을 둔 <b>가정</b>입니다.</p>
+  </section>
+
+  <!-- ③ 직접 만져보는 데모 -->
+  <section class="view" id="demo" aria-labelledby="h-demo">
+    <div class="section-head">
+      <p class="eyebrow">직접 만져보기</p>
+      <h2 id="h-demo">통화 100건 → 큰 글씨 안내문 1장</h2>
+      <p class="section-lede">기관 이름과 안내 주소를 넣고 <b>A4 인쇄</b>를 누르면 게시용 안내문 한 장이 인쇄됩니다. 아래 <b>전화 스크립트</b>와 <b>통화 100건 기록</b>도 함께 만들었습니다.</p>
+    </div>
+
+    <div class="workbench">
+      <form class="controls" id="controls" aria-label="안내문 설정">
+        <div class="control">
+          <label class="control-label" for="inp-office">기관 이름</label>
+          <input id="inp-office" name="office" type="text" value="○○동 주민센터" maxlength="30" autocomplete="off" />
+        </div>
+        <div class="control">
+          <label class="control-label" for="inp-url">QR 링크 주소 <span class="hint">(선택)</span></label>
+          <input id="inp-url" name="url" type="text" inputmode="url" placeholder="https://... 안내 페이지 주소" maxlength="120" autocomplete="off" />
+          <p class="hint">QR 그림은 넣지 않습니다. 게시할 때 담당자가 만든 QR 코드를 오른쪽 점선 자리에 붙입니다.</p>
+        </div>
+        <div class="control-actions">
+          <button type="submit" class="btn primary" id="btn-build">100통 분석해서 안내문 만들기</button>
+          <button type="button" class="btn ghost" id="btn-print">A4 인쇄</button>
+          <button type="button" class="btn ghost" id="btn-copy">안내문 문구 복사</button>
+        </div>
+        <p class="hint" id="load-note" role="status">가상 통화 100건을 불러오는 중…</p>
+        <div class="source-box">
+          <strong>이 데이터는 가상 샘플입니다</strong>
+          <span>실제 주민 통화 기록이 아닙니다. 이름·전화번호·주소는 없고, 질문 100건과 정답 분류를 우리가 만들었습니다.</span>
+        </div>
+      </form>
+
+      <div class="result" id="result" aria-live="polite">
+        <div class="result-head">
+          <div>
+            <h3 class="result-title" id="result-title">자주 묻는 질문 TOP 7</h3>
+            <p class="result-sub" id="result-sub">통화 100건을 분석하고 있어요…</p>
+          </div>
+          <div class="result-badges" id="result-badges"></div>
+        </div>
+
+        <article class="poster" id="a4-poster" aria-label="A4 게시용 민원 안내문 미리보기">
+          <header class="poster-head">
+            <p class="poster-office" id="poster-office">○○동 주민센터</p>
+            <h4 class="poster-title" id="poster-title">자주 묻는 질문 TOP 7</h4>
+            <p class="poster-sub" id="poster-sub">전화 100통 중 75통(75%)이 이 7가지를 물었습니다</p>
+          </header>
+          <ol class="poster-list" id="poster-list"></ol>
+          <footer class="poster-foot">
+            <div class="poster-qr" id="poster-qr">
+              <span class="qr-box" aria-hidden="true">QR</span>
+              <span class="qr-text"><strong>QR 코드 자리</strong><span id="poster-url-text">안내 주소를 입력하면 여기에 적힙니다</span></span>
+            </div>
+            <p class="poster-note" id="poster-note">가상 통화 100건 분석 기준 · 게시 전 담당자가 기관 기준으로 확인</p>
+            <p class="poster-date" id="poster-date">2026-12-29</p>
+          </footer>
+        </article>
+
+        <section class="top7" aria-labelledby="h-top7">
+          <h3 id="h-top7" class="h-sm">반복 질문 7종 — 통화 수</h3>
+          <div class="top7-list" id="top7-list"></div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- 전화 스크립트 -->
+  <section class="view" id="script" aria-labelledby="h-script">
+    <div class="section-head">
+      <p class="eyebrow">전화 받을 때 그대로 읽는 말</p>
+      <h2 id="h-script">전화 응대 스크립트 7종</h2>
+      <p class="section-lede">반복 질문마다 <b>인사 → 확인 → 안내 → 마무리</b> 4단계와 자주 들은 질문 2개를 붙였습니다.</p>
+    </div>
+    <div class="script-wrap">
+      <div class="script-tabs" id="script-tabs" role="tablist" aria-label="반복 질문 7종"></div>
+      <div class="script-panel" id="script-panel" role="tabpanel">
+        <h3 class="script-title" id="script-title">—</h3>
+        <ol class="script-steps" id="script-steps"></ol>
+        <div class="script-faq">
+          <h4>자주 들은 질문</h4>
+          <ul id="script-faq"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 통화 100건 -->
+  <section class="view" id="calls" aria-labelledby="h-calls">
+    <div class="section-head">
+      <p class="eyebrow">근거를 그대로 보기</p>
+      <h2 id="h-calls">가상 통화 100건 기록</h2>
+      <p class="section-lede">100건 모두의 질문·엔진 분류·정답 분류를 표로 봅니다. <b>가상 샘플</b>이며, 일치 여부가 ‘불일치’인 줄이 있으면 그대로 드러납니다.</p>
+    </div>
+    <div class="call-tools">
+      <label class="control-label" for="sel-filter">분류로 거르기</label>
+      <select id="sel-filter" name="filter">
+        <option value="all">전체 100통</option>
+      </select>
+      <span class="hint" id="call-count-note"></span>
+    </div>
+    <div class="table-wrap call-table-wrap">
+      <table class="bench-table small" id="call-table">
+        <thead><tr><th scope="col">#</th><th scope="col">시각</th><th scope="col">질문</th><th scope="col">엔진 분류</th><th scope="col">정답 분류</th><th scope="col">일치</th><th scope="col">통화(초)</th></tr></thead>
+        <tbody id="call-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ④ 실측표 -->
+  <section class="view" id="bench" aria-labelledby="h-bench">
+    <div class="section-head">
+      <p class="eyebrow">before → after</p>
+      <h2 id="h-bench">실측표</h2>
+      <p class="section-lede">가상 통화 <b>100건</b> · 분류 12종(반복 7종 + 소수 5종) · 50회 반복. <b>가상 통화 기반 내부 실측, 실사용자 수 아님.</b></p>
+    </div>
+    <div class="table-wrap">
+      <table class="bench-table" id="bench-table">
+        <caption>질문 분류와 안내문 작성 — 낱말 그대로만 찾는 단순 규칙 vs 민원 안내문 엔진</caption>
+        <thead><tr><th scope="col">방법</th><th scope="col">분류 정확도</th><th scope="col">미분류</th><th scope="col">안내문·스크립트</th><th scope="col">작성 시간</th></tr></thead>
+        <tbody id="bench-body">
+          <tr><td>단순 규칙 — 낱말 그대로만 찾기</td><td>40.0% (40/100)</td><td>60통</td><td>없음</td><td>3시간(가정)</td></tr>
+          <tr class="best"><td>민원 안내문 (engine/minwon-engine.js)</td><td>100.0% (100/100)</td><td>0통</td><td>A4 1장 · 스크립트 7종</td><td>10분(검토+인쇄)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="bench-cards" id="bench-cards" aria-label="실측 요약">
+      <div class="bench-card"><span>반복 7종 비중</span><strong id="b-share">75.0%</strong><small>75통 / 100통</small></div>
+      <div class="bench-card"><span>통화 시간 비중</span><strong id="b-durshare">75.3%</strong><small>반복 7종이 쓴 시간</small></div>
+      <div class="bench-card"><span>A4 안내문</span><strong id="b-pages">1쪽</strong><small>인쇄 PDF 실측</small></div>
+      <div class="bench-card"><span>새 표현 12건</span><strong id="b-holdout">9 / 12</strong><small>미분류 3 · 오분류 0</small></div>
+      <div class="bench-card"><span>자동 처리 시간</span><strong id="b-ms">0.058 ms</strong><small>50회 반복 · p95 0.244ms</small></div>
+      <div class="bench-card"><span>작성 시간</span><strong id="b-time">3시간 → 10분</strong><small>수작업은 가정</small></div>
+    </div>
+
+    <details class="sc-details" open>
+      <summary>반복 질문 7종 표 펼치기</summary>
+      <div class="table-wrap">
+        <table class="bench-table small" id="rank-table">
+          <thead><tr><th scope="col">순위</th><th scope="col">질문</th><th scope="col">통화</th><th scope="col">비중</th><th scope="col">통화 시간(초)</th></tr></thead>
+          <tbody id="rank-body"></tbody>
+        </table>
+      </div>
+    </details>
+    <p class="bench-note">적합·정확도는 화면과 같은 <code>engine/minwon-engine.js</code>로 100건을 분류한 뒤 정답 분류(가상 통화에 우리가 붙인 라벨)와 비교해 잽니다. Python 벤치마크가 같은 규칙을 옮겨 JS와 교차 확인(불일치 0건)했습니다. A4 한 쪽 여부는 Playwright 인쇄 PDF의 쪽수로 쟀습니다(<code>reports/poster_measure.json</code>).</p>
+  </section>
+
+  <!-- ⑤ 만든 과정 -->
+  <section class="view" id="how" aria-labelledby="h-how">
+    <div class="section-head">
+      <p class="eyebrow">AI와 대화해 만든 과정</p>
+      <h2 id="h-how">만든 과정 — 실패 세 번, 다 남겼습니다</h2>
+    </div>
+    <div class="how-grid">
+      <div class="how-card">
+        <h3>낱말 그대로만 찾으면 40통뿐</h3>
+        <p>처음 규칙은 ‘전입신고·인감증명·등본·복지·쓰레기·주차·민방위’라는 낱말이 질문에 그대로 있을 때만 찾았습니다. 100통 중 <b>40통</b>만 맞히고 <b>60통</b>을 미분류로 남겼습니다. “도장 하나 떼러 왔는데요”, “새 집으로 주소 옮기려고요” 같은 말을 잡지 못했습니다. 질문 100건의 말투를 보고 동의어(도장·이사·뽑다·딱지…)를 키워드 길이 점수로 묶어 <b>100/100</b>으로 올렸습니다.</p>
+      </div>
+      <div class="how-card">
+        <h3>새 말투는 못 잡는다 — 9/12</h3>
+        <p>규칙에 없던 말투 12건(‘가구 버리는 날’, ‘교육 이수 확인서’, ‘보증금 보호받으려면’…)으로 시험하니 <b>9건 정확, 3건 미분류, 오분류 0건</b>이었습니다. 모르면 아무 분류에나 넣지 않고 <b>미분류</b>로 남기게 했습니다 — 잘못 분류해서 엉뚱한 안내를 만드는 것보다 담당자가 보는 편이 낫습니다.</p>
+      </div>
+      <div class="how-card">
+        <h3>A4 한 쪽에 7종을 큰 글씨로</h3>
+        <p>안내문은 제목(세리프 26px) · 한 줄 안내 · 준비물·어디서 세 줄로 항목을 잘랐습니다. <code>#a4-poster</code>를 A4 비율(210:297)로 고정하고, 담당자가 채운 기관 이름과 주소가 그대로 인쇄됩니다. 인쇄 PDF 쪽수와 A4 높이를 Playwright로 재 <b>1쪽</b>을 확인했습니다.</p>
+      </div>
+      <div class="how-card">
+        <h3>같은 엔진을 화면과 시험이 함께 쓴다</h3>
+        <p>분류·집계·안내문·스크립트는 <code>engine/minwon-engine.js</code> 한 곳에 있습니다. 화면(<code>app/app.js</code>)과 Node 벤치마크(<code>scripts/run_engine.mjs</code>)가 같은 파일을 부르고, Python 사본과 100건+12건을 교차 확인해 <b>불일치 0건</b>을 확인했습니다. 외부 API·키·유료 크레딧은 쓰지 않습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ 한계 -->
+  <section class="view" id="limits" aria-labelledby="h-limits">
+    <div class="section-head">
+      <p class="eyebrow">읽기 전에</p>
+      <h2 id="h-limits">한계 · 면책</h2>
+    </div>
+    <ul class="limits">
+      <li><b>가상 통화 100건입니다.</b> 실제 주민의 통화·민원 기록이 아니며, 질문 100건과 정답 분류는 우리가 만든 가상 샘플입니다. 실사용자 수나 실제 민원 감소 효과를 잰 것이 아닙니다.</li>
+      <li><b>안내 문구는 초안입니다.</b> 준비물·처리 기관·수수료·운영 시간은 지자체 조례와 당일 운영에 따라 다릅니다. 게시 전 담당자가 기관 기준으로 확인해야 하며, 이 앱은 법률·행정 자문이나 확정 안내가 아닙니다.</li>
+      <li><b>분류는 키워드 규칙입니다.</b> 새 표현 12건 시험에서 3건은 미분류로 남았습니다. 규칙 밖 말투는 담당자가 확인해야 합니다.</li>
+      <li><b>3시간 → 10분은 가정 기반 추정입니다.</b> 3시간은 통화 1건 45초 읽기(75분) + 질문 1종 15분 작성(105분)이라는 가정이고, 10분은 검토 8분·인쇄 2분 목표입니다. 자동 분석·생성은 실측 0.063ms입니다.</li>
+      <li><b>개인정보를 다루지 않습니다.</b> 가상 통화 기록에는 이름·전화번호·주소·주민등록번호가 없습니다. 실제 통화 기록을 넣는 기능은 없습니다.</li>
+      <li><b>QR 코드 그림은 만들지 않습니다.</b> 안내 주소와 점선 자리만 제공하며, QR 그림은 게시할 때 담당자가 만든 것을 붙입니다.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>민원 안내문</strong>
+      <span>2026 「AI 불씨」 타산지석 10호. 브라우저 안에서 결정적으로 실행됩니다(서버·외부 API·키 없음). 통화 100건은 가상 샘플입니다.</span>
+    </div>
+    <div class="footer-col">
+      <a href="https://github.com/changgi/minwon-annae-mun">GitHub changgi/minwon-annae-mun</a>
+      <a href="./BENCHMARK_REPORT.md">BENCHMARK_REPORT.md</a>
+      <a href="./EVIDENCE.md">EVIDENCE.md</a>
+    </div>
+    <div class="footer-col">
+      <span>실측 기준일 2026-12-29</span>
+      <span>가상 통화 100건 · 내부 실측</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="./app/app.js"></script>
+</body>
+</html>

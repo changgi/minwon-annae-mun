@@ -1,0 +1,161 @@
+{
+  "base": "http://127.0.0.1:8800",
+  "passed": 29,
+  "total": 29,
+  "results": [
+    {
+      "ok": true,
+      "name": "h1 하나",
+      "detail": "1"
+    },
+    {
+      "ok": true,
+      "name": "h1 제목",
+      "detail": "주민센터 전화 100통의 절반, 같은 질문이었다"
+    },
+    {
+      "ok": true,
+      "name": "불러오기 안내",
+      "detail": "가상 통화 100통을 분석했어요 — 반복 7종이 75통(75.0%), 미분류 0통. 기"
+    },
+    {
+      "ok": true,
+      "name": "안내문 항목 7종",
+      "detail": "7"
+    },
+    {
+      "ok": true,
+      "name": "안내문 제목",
+      "detail": "자주 묻는 질문 TOP 7"
+    },
+    {
+      "ok": true,
+      "name": "기본 기관 이름",
+      "detail": "○○동 주민센터"
+    },
+    {
+      "ok": true,
+      "name": "TOP 7 표시",
+      "detail": "7"
+    },
+    {
+      "ok": true,
+      "name": "분류 100/100 배지",
+      "detail": "분류 100/100\n반복 7종 75.0%\nA4 1장"
+    },
+    {
+      "ok": true,
+      "name": "반복 7종 비중 75.0%",
+      "detail": "75.0%"
+    },
+    {
+      "ok": true,
+      "name": "기관 이름 반영",
+      "detail": "성남시 수정구 ○○동 주민센터"
+    },
+    {
+      "ok": true,
+      "name": "QR 링크 주소 반영",
+      "detail": "https://example.go.kr/minwon"
+    },
+    {
+      "ok": true,
+      "name": "다시 만들기 후 안내문 유지",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "스크립트 탭 7종",
+      "detail": "7"
+    },
+    {
+      "ok": true,
+      "name": "첫 스크립트 제목",
+      "detail": "전입신고 — 전화 15통"
+    },
+    {
+      "ok": true,
+      "name": "스크립트 4단계",
+      "detail": "인사 / 확인 / 안내 / 마무리"
+    },
+    {
+      "ok": true,
+      "name": "탭 전환",
+      "detail": "인감·본인서명 — 전화 13통"
+    },
+    {
+      "ok": true,
+      "name": "자주 들은 질문 표시",
+      "detail": "2"
+    },
+    {
+      "ok": true,
+      "name": "통화 표 100행",
+      "detail": "100"
+    },
+    {
+      "ok": true,
+      "name": "100건 모두 일치",
+      "detail": "100"
+    },
+    {
+      "ok": true,
+      "name": "분류 필터(전입신고 15통)",
+      "detail": "15"
+    },
+    {
+      "ok": true,
+      "name": "실측표 2행",
+      "detail": "2"
+    },
+    {
+      "ok": true,
+      "name": "반복 7종 표 7행",
+      "detail": "7"
+    },
+    {
+      "ok": true,
+      "name": "실측표 40.0% → 100.0%",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "실측 고지",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "가상 통화 고지",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "데이터 샘플 안내 상자",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "390px 가로 넘침 0",
+      "detail": "scrollWidth-clientWidth=0"
+    },
+    {
+      "ok": true,
+      "name": "터치 대상 ≥44px",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "콘솔 오류 0",
+      "detail": ""
+    }
+  ],
+  "console_errors": [],
+  "shots": [
+    "01-hero-desktop.png",
+    "02-demo-desktop.png",
+    "03-script-desktop.png",
+    "04-bench-desktop.png",
+    "05-hero-390.png",
+    "06-demo-390.png"
+  ]
+}

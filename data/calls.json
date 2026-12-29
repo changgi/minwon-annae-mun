@@ -1,0 +1,706 @@
+{
+  "note": "가상 통화 100건 샘플. 실제 주민 통화·민원 기록이 아니며 이름·전화번호·주소는 없다.",
+  "office": "○○동 주민센터",
+  "calls": [
+    {
+      "id": "C001",
+      "time": "09:04",
+      "question": "주민등록등본 한 통 뽑으려고요",
+      "category": "deungbon",
+      "durationSec": 133
+    },
+    {
+      "id": "C002",
+      "time": "09:12",
+      "question": "민방위 사이버교육 어떻게 들어요?",
+      "category": "minbangwi",
+      "durationSec": 59
+    },
+    {
+      "id": "C003",
+      "time": "09:19",
+      "question": "복지 상담 받으려고 하는데 담당자 계세요?",
+      "category": "bokji",
+      "durationSec": 118
+    },
+    {
+      "id": "C004",
+      "time": "09:26",
+      "question": "아이 전학 때문에 주소를 옮겨야 하는데 신고는 어떻게 하나요?",
+      "category": "jeonin",
+      "durationSec": 177
+    },
+    {
+      "id": "C005",
+      "time": "09:27",
+      "question": "주민등록증 재발급하려면 사진 가져와야 하나요?",
+      "category": "jeungmyeong",
+      "durationSec": 44
+    },
+    {
+      "id": "C006",
+      "time": "09:34",
+      "question": "주말에도 쓰레기 버릴 수 있나요?",
+      "category": "sseuregi",
+      "durationSec": 103
+    },
+    {
+      "id": "C007",
+      "time": "09:41",
+      "question": "초본 필요해서 왔어요",
+      "category": "deungbon",
+      "durationSec": 162
+    },
+    {
+      "id": "C008",
+      "time": "09:48",
+      "question": "이사 왔는데 전입신고는 어떻게 해요?",
+      "category": "jeonin",
+      "durationSec": 71
+    },
+    {
+      "id": "C009",
+      "time": "09:49",
+      "question": "예비군이랑 민방위는 다른가요?",
+      "category": "minbangwi",
+      "durationSec": 88
+    },
+    {
+      "id": "C010",
+      "time": "09:56",
+      "question": "겨울에 가스비가 너무 많이 나와서요, 지원금 있나요?",
+      "category": "bokji",
+      "durationSec": 147
+    },
+    {
+      "id": "C011",
+      "time": "10:03",
+      "question": "인감증명서 한 장 뗄 수 있어요?",
+      "category": "ingam",
+      "durationSec": 56
+    },
+    {
+      "id": "C012",
+      "time": "10:04",
+      "question": "신분증 분실 신고를 해야 하나요?",
+      "category": "jeungmyeong",
+      "durationSec": 73
+    },
+    {
+      "id": "C013",
+      "time": "10:11",
+      "question": "이불 같은 거 버리려면 스티커 붙여야 한다면 어디서 받아요?",
+      "category": "sseuregi",
+      "durationSec": 132
+    },
+    {
+      "id": "C014",
+      "time": "10:18",
+      "question": "등본하고 초본 차이가 뭐예요?",
+      "category": "deungbon",
+      "durationSec": 191
+    },
+    {
+      "id": "C015",
+      "time": "10:25",
+      "question": "새 집으로 주소 옮기려고 하는데요",
+      "category": "jeonin",
+      "durationSec": 100
+    },
+    {
+      "id": "C016",
+      "time": "10:26",
+      "question": "훈련 받으러 왔는데 어디로 가야 해요?",
+      "category": "minbangwi",
+      "durationSec": 117
+    },
+    {
+      "id": "C017",
+      "time": "10:33",
+      "question": "차상위계층 신청 가능한가요?",
+      "category": "bokji",
+      "durationSec": 176
+    },
+    {
+      "id": "C018",
+      "time": "10:40",
+      "question": "인감증명 대리 발급 되나요?",
+      "category": "ingam",
+      "durationSec": 85
+    },
+    {
+      "id": "C019",
+      "time": "10:41",
+      "question": "주민등록증 주소가 바뀌었는데 새로 받아야 해요?",
+      "category": "jeungmyeong",
+      "durationSec": 102
+    },
+    {
+      "id": "C020",
+      "time": "10:48",
+      "question": "불법주정차 딱지가 날아왔는데 어떻게 하나요?",
+      "category": "jucha",
+      "durationSec": 161
+    },
+    {
+      "id": "C021",
+      "time": "10:55",
+      "question": "동사무소에서 주민등록 떼 주시나요?",
+      "category": "deungbon",
+      "durationSec": 70
+    },
+    {
+      "id": "C022",
+      "time": "11:02",
+      "question": "전입신고 하러 오면 뭐 가져가야 하나요?",
+      "category": "jeonin",
+      "durationSec": 129
+    },
+    {
+      "id": "C023",
+      "time": "11:03",
+      "question": "가족관계증명서 한 부 뽑으려고 해요",
+      "category": "gajok",
+      "durationSec": 146
+    },
+    {
+      "id": "C024",
+      "time": "11:10",
+      "question": "긴급지원 신청하면 얼마나 걸리나요?",
+      "category": "bokji",
+      "durationSec": 55
+    },
+    {
+      "id": "C025",
+      "time": "11:17",
+      "question": "본인서명사실확인서도 발급되나요?",
+      "category": "ingam",
+      "durationSec": 114
+    },
+    {
+      "id": "C026",
+      "time": "11:18",
+      "question": "재산세 고지서가 안 왔어요",
+      "category": "jibangse",
+      "durationSec": 131
+    },
+    {
+      "id": "C027",
+      "time": "11:25",
+      "question": "우리 아파트 앞에 매일 차를 대는데 주차 신고는 어디에 해요?",
+      "category": "jucha",
+      "durationSec": 190
+    },
+    {
+      "id": "C028",
+      "time": "11:32",
+      "question": "전세 계약서 쓰려는데 등본이 있어야 해서요",
+      "category": "deungbon",
+      "durationSec": 99
+    },
+    {
+      "id": "C029",
+      "time": "11:39",
+      "question": "어제 이사했어요. 오늘 전입신고 되나요?",
+      "category": "jeonin",
+      "durationSec": 158
+    },
+    {
+      "id": "C030",
+      "time": "11:40",
+      "question": "출생신고 아직 안 했는데 지금 해도 되나요?",
+      "category": "gajok",
+      "durationSec": 175
+    },
+    {
+      "id": "C031",
+      "time": "11:47",
+      "question": "한부모 지원금 신청하려면 뭐가 필요해요?",
+      "category": "bokji",
+      "durationSec": 84
+    },
+    {
+      "id": "C032",
+      "time": "11:54",
+      "question": "도장 하나 떼러 왔는데요",
+      "category": "ingam",
+      "durationSec": 143
+    },
+    {
+      "id": "C033",
+      "time": "11:55",
+      "question": "자동차세 납부기간이 언제까지예요?",
+      "category": "jibangse",
+      "durationSec": 160
+    },
+    {
+      "id": "C034",
+      "time": "12:02",
+      "question": "주차 단속 시간이 언제예요?",
+      "category": "jucha",
+      "durationSec": 69
+    },
+    {
+      "id": "C035",
+      "time": "12:09",
+      "question": "주소가 다 나오는 서류가 필요해요",
+      "category": "deungbon",
+      "durationSec": 128
+    },
+    {
+      "id": "C036",
+      "time": "12:16",
+      "question": "온라인으로 전입신고 할 수 있나요?",
+      "category": "jeonin",
+      "durationSec": 187
+    },
+    {
+      "id": "C037",
+      "time": "12:17",
+      "question": "혼인신고 서류 뭐가 필요해요?",
+      "category": "gajok",
+      "durationSec": 54
+    },
+    {
+      "id": "C038",
+      "time": "12:24",
+      "question": "복지 혜택을 받을 수 있는지 확인하고 싶어요",
+      "category": "bokji",
+      "durationSec": 113
+    },
+    {
+      "id": "C039",
+      "time": "12:31",
+      "question": "인감 도장을 새로 만들어야 하는데 등록도 하나요?",
+      "category": "ingam",
+      "durationSec": 172
+    },
+    {
+      "id": "C040",
+      "time": "12:32",
+      "question": "취득세는 여기서 내나요?",
+      "category": "jibangse",
+      "durationSec": 189
+    },
+    {
+      "id": "C041",
+      "time": "12:39",
+      "question": "공영주차장 월 정기권 받을 수 있나요?",
+      "category": "jucha",
+      "durationSec": 98
+    },
+    {
+      "id": "C042",
+      "time": "12:46",
+      "question": "한 동에만 나오게 해서 뽑을 수 있어요?",
+      "category": "deungbon",
+      "durationSec": 157
+    },
+    {
+      "id": "C043",
+      "time": "12:53",
+      "question": "전입신고 대리로도 되나요? 아들이 대신 가려고요",
+      "category": "jeonin",
+      "durationSec": 66
+    },
+    {
+      "id": "C044",
+      "time": "12:54",
+      "question": "사망신고하러 왔습니다",
+      "category": "gajok",
+      "durationSec": 83
+    },
+    {
+      "id": "C045",
+      "time": "13:01",
+      "question": "실직하고 나서 도무지 방법이 없어서요",
+      "category": "bokji",
+      "durationSec": 142
+    },
+    {
+      "id": "C046",
+      "time": "13:08",
+      "question": "인감증명하고 본인서명 중에 뭐가 더 좋아요?",
+      "category": "ingam",
+      "durationSec": 51
+    },
+    {
+      "id": "C047",
+      "time": "13:09",
+      "question": "고지서 금액이 이상해서 확인하고 싶어요",
+      "category": "jibangse",
+      "durationSec": 68
+    },
+    {
+      "id": "C048",
+      "time": "13:16",
+      "question": "잠깐 세워 둔 사이 견인되었을 때 어디에 전화해요?",
+      "category": "jucha",
+      "durationSec": 127
+    },
+    {
+      "id": "C049",
+      "time": "13:23",
+      "question": "등본 대리 발급 가능한가요?",
+      "category": "deungbon",
+      "durationSec": 186
+    },
+    {
+      "id": "C050",
+      "time": "13:30",
+      "question": "전입신고 기한 지났는데 괜찮을까요?",
+      "category": "jeonin",
+      "durationSec": 95
+    },
+    {
+      "id": "C051",
+      "time": "13:31",
+      "question": "이혼 후에 자녀 호적 정리 어떻게 하나요?",
+      "category": "gajok",
+      "durationSec": 112
+    },
+    {
+      "id": "C052",
+      "time": "13:38",
+      "question": "장애인 이동 지원 같은 것도 주민센터에서 안내하나요?",
+      "category": "bokji",
+      "durationSec": 171
+    },
+    {
+      "id": "C053",
+      "time": "13:45",
+      "question": "인감증명서 유효기간이 얼마나 되나요?",
+      "category": "ingam",
+      "durationSec": 80
+    },
+    {
+      "id": "C054",
+      "time": "13:46",
+      "question": "주민자치센터 프로그램 언제 모집해요?",
+      "category": "gita",
+      "durationSec": 97
+    },
+    {
+      "id": "C055",
+      "time": "13:53",
+      "question": "주차 위반 과태료 이의신청은 어떻게 해요?",
+      "category": "jucha",
+      "durationSec": 156
+    },
+    {
+      "id": "C056",
+      "time": "14:00",
+      "question": "무인민원발급기에서도 주민등록등본 나오나요?",
+      "category": "deungbon",
+      "durationSec": 65
+    },
+    {
+      "id": "C057",
+      "time": "14:07",
+      "question": "주소 변경 신고를 오늘 하면 언제부터 되는 거예요?",
+      "category": "jeonin",
+      "durationSec": 124
+    },
+    {
+      "id": "C058",
+      "time": "14:08",
+      "question": "증명서 종류가 여러 개인데 뭐가 다른가요?",
+      "category": "gajok",
+      "durationSec": 141
+    },
+    {
+      "id": "C059",
+      "time": "14:15",
+      "question": "종량제 봉투 어디서 사요?",
+      "category": "sseuregi",
+      "durationSec": 50
+    },
+    {
+      "id": "C060",
+      "time": "14:22",
+      "question": "부모님 도장 가져오면 대신 떼어 드릴 수 있나요?",
+      "category": "ingam",
+      "durationSec": 109
+    },
+    {
+      "id": "C061",
+      "time": "14:23",
+      "question": "회의실 대관 신청 가능한가요?",
+      "category": "gita",
+      "durationSec": 126
+    },
+    {
+      "id": "C062",
+      "time": "14:30",
+      "question": "동네 이면도로에 차가 막고 있어요",
+      "category": "jucha",
+      "durationSec": 185
+    },
+    {
+      "id": "C063",
+      "time": "14:37",
+      "question": "등본 지금 여기서 바로 받을 수 있죠?",
+      "category": "deungbon",
+      "durationSec": 94
+    },
+    {
+      "id": "C064",
+      "time": "14:44",
+      "question": "지난달에 이사했는데 지금 전입신고 해도 되나요?",
+      "category": "jeonin",
+      "durationSec": 153
+    },
+    {
+      "id": "C065",
+      "time": "14:45",
+      "question": "확정일자 받으려고 왔어요",
+      "category": "hwangjeong",
+      "durationSec": 170
+    },
+    {
+      "id": "C066",
+      "time": "14:52",
+      "question": "재활용 쓰레기 분리수거 요일이 언제인가요?",
+      "category": "sseuregi",
+      "durationSec": 79
+    },
+    {
+      "id": "C067",
+      "time": "14:59",
+      "question": "인감증명서 발급 수수료 얼마예요?",
+      "category": "ingam",
+      "durationSec": 138
+    },
+    {
+      "id": "C068",
+      "time": "15:00",
+      "question": "도서관은 몇 시까지 하나요?",
+      "category": "gita",
+      "durationSec": 155
+    },
+    {
+      "id": "C069",
+      "time": "15:07",
+      "question": "주차장 사용료 환불받을 수 있나요?",
+      "category": "jucha",
+      "durationSec": 64
+    },
+    {
+      "id": "C070",
+      "time": "15:14",
+      "question": "주민등록 초본에 개명 기록은 어떻게 나와요?",
+      "category": "deungbon",
+      "durationSec": 123
+    },
+    {
+      "id": "C071",
+      "time": "15:21",
+      "question": "전입신고하고 등본도 같이 떼려는데요",
+      "category": "jeonin",
+      "durationSec": 182
+    },
+    {
+      "id": "C072",
+      "time": "15:22",
+      "question": "전세 계약서 들고 왔는데 확정일자 비용 있나요?",
+      "category": "hwangjeong",
+      "durationSec": 49
+    },
+    {
+      "id": "C073",
+      "time": "15:29",
+      "question": "대형폐기물 오래된 장롱 버려야 하는데요",
+      "category": "sseuregi",
+      "durationSec": 108
+    },
+    {
+      "id": "C074",
+      "time": "15:36",
+      "question": "온라인으로 인감증명서 발급 가능한가요?",
+      "category": "ingam",
+      "durationSec": 167
+    },
+    {
+      "id": "C075",
+      "time": "15:37",
+      "question": "여권 발급도 여기서 되나요?",
+      "category": "gita",
+      "durationSec": 184
+    },
+    {
+      "id": "C076",
+      "time": "15:44",
+      "question": "민방위 교육 올해는 언제 받나요?",
+      "category": "minbangwi",
+      "durationSec": 93
+    },
+    {
+      "id": "C077",
+      "time": "15:51",
+      "question": "전입일이 언제인지 확인하는 서류가 필요해요",
+      "category": "deungbon",
+      "durationSec": 152
+    },
+    {
+      "id": "C078",
+      "time": "15:58",
+      "question": "살던 집에서 새 주소로 옮기면 집주인 동의가 필요한가요?",
+      "category": "jeonin",
+      "durationSec": 61
+    },
+    {
+      "id": "C079",
+      "time": "15:59",
+      "question": "임대차 계약 갱신을 했는데 다시 받아야 하나요?",
+      "category": "hwangjeong",
+      "durationSec": 78
+    },
+    {
+      "id": "C080",
+      "time": "16:06",
+      "question": "쓰레기 배출 시간이 어떻게 되나요?",
+      "category": "sseuregi",
+      "durationSec": 137
+    },
+    {
+      "id": "C081",
+      "time": "16:13",
+      "question": "내 도장으로 서명 확인서를 받으려면요",
+      "category": "ingam",
+      "durationSec": 46
+    },
+    {
+      "id": "C082",
+      "time": "16:14",
+      "question": "어르신 교양강좌 신청하고 싶어요",
+      "category": "gita",
+      "durationSec": 63
+    },
+    {
+      "id": "C083",
+      "time": "16:21",
+      "question": "비상소집 훈련 불참하면 과태료가 있나요?",
+      "category": "minbangwi",
+      "durationSec": 122
+    },
+    {
+      "id": "C084",
+      "time": "16:28",
+      "question": "갑자기 일을 못 하게 됐는데 긴급복지 같은 지원이 있나요?",
+      "category": "bokji",
+      "durationSec": 181
+    },
+    {
+      "id": "C085",
+      "time": "16:35",
+      "question": "전입신고 수수료 있나요?",
+      "category": "jeonin",
+      "durationSec": 90
+    },
+    {
+      "id": "C086",
+      "time": "16:36",
+      "question": "전월세 신고제가 의무인가요?",
+      "category": "hwangjeong",
+      "durationSec": 107
+    },
+    {
+      "id": "C087",
+      "time": "16:43",
+      "question": "분리수거함이 어디에 있어요?",
+      "category": "sseuregi",
+      "durationSec": 166
+    },
+    {
+      "id": "C088",
+      "time": "16:50",
+      "question": "인감 변경 등록 하려고 하는데요",
+      "category": "ingam",
+      "durationSec": 75
+    },
+    {
+      "id": "C089",
+      "time": "16:51",
+      "question": "동 주민총회가 언제인가요?",
+      "category": "gita",
+      "durationSec": 92
+    },
+    {
+      "id": "C090",
+      "time": "16:58",
+      "question": "민방위 편입이 됐는데 아직 아무 연락이 없어요",
+      "category": "minbangwi",
+      "durationSec": 151
+    },
+    {
+      "id": "C091",
+      "time": "17:05",
+      "question": "생계가 어려운데 어떤 도움을 받을 수 있을까요?",
+      "category": "bokji",
+      "durationSec": 60
+    },
+    {
+      "id": "C092",
+      "time": "17:12",
+      "question": "임대차 계약서 없이 전입신고 가능해요?",
+      "category": "jeonin",
+      "durationSec": 119
+    },
+    {
+      "id": "C093",
+      "time": "17:13",
+      "question": "확정일자를 인터넷으로 받을 수 있나요?",
+      "category": "hwangjeong",
+      "durationSec": 136
+    },
+    {
+      "id": "C094",
+      "time": "17:20",
+      "question": "폐가전은 어떻게 버려요?",
+      "category": "sseuregi",
+      "durationSec": 45
+    },
+    {
+      "id": "C095",
+      "time": "17:27",
+      "question": "집에서 도장을 못 찾았는데 본인 확인서 같은 거 받을 수 있나요?",
+      "category": "ingam",
+      "durationSec": 104
+    },
+    {
+      "id": "C096",
+      "time": "17:35",
+      "question": "대대에서 소대 변경하고 싶어요",
+      "category": "minbangwi",
+      "durationSec": 180
+    },
+    {
+      "id": "C097",
+      "time": "17:42",
+      "question": "기초생활수급 신청은 어떻게 하나요?",
+      "category": "bokji",
+      "durationSec": 89
+    },
+    {
+      "id": "C098",
+      "time": "17:49",
+      "question": "전입신고 하고 나서 확정일자도 받을 수 있나요?",
+      "category": "jeonin",
+      "durationSec": 148
+    },
+    {
+      "id": "C099",
+      "time": "17:50",
+      "question": "주민등록증을 잃어버렸어요",
+      "category": "jeungmyeong",
+      "durationSec": 165
+    },
+    {
+      "id": "C100",
+      "time": "17:57",
+      "question": "재활용품 정리하는 날이 따로 있나요?",
+      "category": "sseuregi",
+      "durationSec": 74
+    }
+  ]
+}
