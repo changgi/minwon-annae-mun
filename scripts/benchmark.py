@@ -18,7 +18,7 @@ import json
 import os
 import shutil
 import statistics
-import subprocess
+import subprocess  # nosec B404 — 자체 scripts/run_engine.mjs 를 argv 목록으로 실행(입력은 파이프, 셸 없음)
 import sys
 from pathlib import Path
 
@@ -82,7 +82,7 @@ def percentile(values: list[float], p: float) -> float:
 
 def run_engine() -> dict:
     payload = json.dumps({"calls": CALLS, "items": ITEMS, "holdout": HOLDOUT, "repeats": REPEATS}, ensure_ascii=False)
-    proc = subprocess.run([NODE, str(ROOT / "scripts" / "run_engine.mjs")], input=payload.encode("utf-8"), capture_output=True)
+    proc = subprocess.run([NODE, str(ROOT / "scripts" / "run_engine.mjs")], input=payload.encode("utf-8"), capture_output=True)  # nosec B603 — 같은 저장소 스크립트, argv 목록·셸 없음
     if proc.returncode != 0:
         sys.stderr.write(proc.stderr.decode("utf-8", "replace"))
         raise SystemExit("run_engine.mjs failed")
