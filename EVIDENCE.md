@@ -46,7 +46,7 @@
 - 실측: 표 2행 · 반복 7종 표 7행 · 40.0% → 100.0% · 가상 통화 고지 · 샘플 안내 상자
 - 390×844: `scrollWidth - clientWidth = 0` · 터치 대상 ≥44px
 
-라이브 재확인: `docs/screenshots/e2e-results-live.json` (같은 29검사, https://changgi.github.io/minwon-annae-mun/).
+라이브 재확인: `docs/screenshots/e2e-results-live.json` 29/29 · `docs/poster_measure_live.json` 1쪽 · `docs/ui-craft-live.json` 100.0 A+ (https://changgi.github.io/minwon-annae-mun/, Pages build 52473580683 built, main / root).
 
 캡처: `docs/screenshots/01-hero-desktop.png` · `02-demo-desktop.png` · `03-script-desktop.png` · `04-bench-desktop.png` · `05-hero-390.png` · `06-demo-390.png` · `og-cover.png`(1200×630).
 
@@ -72,7 +72,7 @@
 | ui-craft (`verify_ui_craft.py --strict --gate`) | 100.0 A+ (로컬·라이브) | `docs/ui-craft-local.json` · `docs/ui-craft-live.json` |
 | slop_scan (`--gate`) | fail 0 · warn 0 | `docs/slop-scan.json` |
 | NextSAST | C0 · H0 · M0 · L0 | `docs/nextsast.json` |
-| GitHub Actions CI | gitleaks · 구문 · 단위 11 · 벤치마크 게이트 · 문서 대조 (`ci.yml`) + 로컬 서버 200 (`http-check.yml`) | `.github/workflows/` |
+| GitHub Actions CI | gitleaks · 구문 · 단위 11 · 벤치마크 게이트 · 문서 대조 (`ci.yml`, run 52473583092 success) + 로컬 서버 200 (`http-check.yml`, run 52473582734 success) | `.github/workflows/` |
 | 라이브 Pages | HTTP 200 · Pages `built` (main / root) | https://changgi.github.io/minwon-annae-mun/ |
 
 ## 7. 이 증빙이 말하지 않는 것
