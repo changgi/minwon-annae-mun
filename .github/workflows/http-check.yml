@@ -1,0 +1,31 @@
+name: HTTP check
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  http-check:
+    name: 정적 서버 기동 · 화면·데이터 200
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: 로컬 정적 서버 200 확인
+        run: |
+          python3 -m http.server 8800 --bind 127.0.0.1 &
+          SERVER_PID=$!
+          for i in $(seq 1 50); do
+            if curl -sf http://127.0.0.1:8800/index.html > /dev/null; then break; fi
+            sleep 0.2
+          done
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8800/)" = "200"
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8800/engine/minwon-engine.js)" = "200"
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8800/data/calls.json)" = "200"
+          curl -s http://127.0.0.1:8800/data/calls.json | head -c 20
+          echo
+          kill $SERVER_PID
