@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "_note": "게이트 결함 주입 자기시험 스펙 — minwon-annae-mun. 게이트는 질문 분류·반복 질문 집계·A4 안내문 엔진 단위 시험(tests/engine.test.mjs — 100통 분류·TOP 7).",
+  "root": "..",
+  "timeout": 180,
+  "cases": [
+    {
+      "id": "clean-tests",
+      "why": "망가뜨리지 않은 상태에서 단위 시험 11개가 초록인가",
+      "mutations": [],
+      "gate": "node --test",
+      "expect": {
+        "exit": "zero"
+      }
+    },
+    {
+      "id": "classify-keywords-off",
+      "why": "키워드 분류를 끄면(100건 미분류) 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "engine/minwon-engine.js",
+          "find": "      if (hasIn(q, k)) { score += k.length; matched.push(k); }",
+          "replace": "      if (false) { score += k.length; matched.push(k); }"
+        }
+      ],
+      "gate": "node --test",
+      "expect": {
+        "exit": "nonzero"
+      }
+    },
+    {
+      "id": "unknown-label-changed",
+      "why": "미분류 라벨을 바꾸면 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "engine/minwon-engine.js",
+          "find": "  if (!best) return { id: null, label: \"미분류\", score: 0, matched: [] };",
+          "replace": "  if (!best) return { id: null, label: \"기타\", score: 0, matched: [] };"
+        }
+      ],
+      "gate": "node --test",
+      "expect": {
+        "exit": "nonzero"
+      }
+    },
+    {
+      "id": "top7-count-zeroed",
+      "why": "반복 7종 통화 수 합계를 0으로 만들면(75통·75.0% 붕괴) 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "engine/minwon-engine.js",
+          "find": "  const top7Count = repeated7.reduce((s, u) => s + u.count, 0);",
+          "replace": "  const top7Count = repeated7.reduce((s, u) => s + 0, 0);"
+        }
+      ],
+      "gate": "node --test",
+      "expect": {
+        "exit": "nonzero"
+      }
+    }
+  ]
+}
